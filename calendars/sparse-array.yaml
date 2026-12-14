@@ -12,3 +12,15 @@ events:
       interval:
         days: 14
       until: 2026-12-31 00:00:00
+
+  - summary: Sparse Array Work Session
+    description: |
+      Meeting Link: https://meet.google.com/sks-mvuh-tjy
+      Meeting notes: https://hackmd.io/9UCjKdRUTEeoS8KdQNll-A
+
+    begin: 2027-01-18 14:00:00
+    duration: { minutes: 60 }
+    repeat:
+      interval:
+        days: 14
+      until: 2027-12-31 00:00:00

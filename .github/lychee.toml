@@ -21,6 +21,7 @@ exclude = [
   'cdc\.gov',
 
   # Links from pages captured for posterity, but no longer active
+  'libraries\.io',
   'www.dsb.dk'
 ]
 

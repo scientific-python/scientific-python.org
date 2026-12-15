@@ -22,8 +22,12 @@
               src="/images/content_copy.svg"
               onclick="navigator.clipboard.writeText('{{ printf "%s%s.ics" $pageLink $key }}');"
             />
+            {{ $summaries := slice }}
             {{ range .events }}
-            <div class="calendar-event">{{ .summary }}</div>
+            {{ $summaries = $summaries | append .summary }}
+            {{ end }}
+            {{ range uniq $summaries }}
+            <div class="calendar-event">{{ . }}</div>
             {{ end }}
           </div>
           {{ end }}

@@ -1,4 +1,4 @@
-.PHONY: help prepare html serve serve-dev clean calendars yaml2ics-install teams teams-clean core-project-json
+.PHONY: help submodules prepare prepare-tools html serve serve-dev clean calendars yaml2ics-install teams teams-clean core-project-json
 .DEFAULT_GOAL := help
 SHELL:=/bin/bash
 
@@ -9,8 +9,12 @@ help:   ## show this help
 	@echo "Possible commands are:"
 	@grep -h "##" $(MAKEFILE_LIST) | grep -v grep | sed -e 's/\(.*\):.*##\(.*\)/    \1: \2/'
 
-prepare:
+prepare: submodules prepare-tools
+
+submodules:
 	git submodule update --init --recursive
+
+prepare-tools:
 	((python -c 'import yaml2ics' && pre-commit) > /dev/null 2>&1) || python -m pip install -q -r requirements.txt
 	test -f .git/hooks/pre-commit || pre-commit install
 
@@ -67,7 +71,7 @@ html: prepare calendars core-project-json ## build the website in ./public
 serve: prepare calendars core-project-json ## serve the website
 	@hugo --printI18nWarnings server
 
-serve-dev: prepare calendars
+serve-dev: prepare-tools calendars
 	@hugo --printI18nWarnings server --disableFastRender
 
 clean:

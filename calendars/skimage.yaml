@@ -54,4 +54,6 @@ events:
     repeat:
       interval:
         days: 7
-      until: 2027-12-01 00:00:00
+      until: 2027-12-20
+      except_on:
+        - 2026-12-29

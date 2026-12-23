@@ -14,9 +14,9 @@ events:
       interval:
         days: 7
       until: 2027-12-31 00:00:00
-      except:
-        - 2026-12-24 12:00:00
-        - 2026-12-31 12:00:00
+      except_on:
+        - 2026-12-24
+        - 2026-12-31
 
   # - summary: NetworkX Dispatching Call
   #   description: |

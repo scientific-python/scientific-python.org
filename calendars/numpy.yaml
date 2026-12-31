@@ -13,11 +13,7 @@ events:
     begin: 2027-01-13 18:00:00 +00:00
     end: 2027-01-13 19:00:00 +00:00
     url: https://numfocus-org.zoom.us/j/83278611437?pwd=ekhoLzlHRjdWc0NOY2FQM0NPemdkZz09
-    repeat:
-      interval:
-        # seconds, minutes, hours, days, weeks, months, years
-        days: 14
-      until: 2028-01-01 00:00:00 +00:00
+    ics: RRULE:FREQ=WEEKLY;INTERVAL=2;BYDAY=WE
 
   - summary: NumPy Triage Call
     description: |
@@ -31,11 +27,7 @@ events:
     begin: 2026-01-07 18:00:00 +00:00
     end: 2026-01-07 19:00:00 +00:00
     url: https://numfocus-org.zoom.us/j/82096749952?pwd=MW9oUmtKQ1c3a2gydGk1RTdYUUVXZz09
-    repeat:
-      interval:
-        # seconds, minutes, hours, days, weeks, months, years
-        days: 14
-      until: 2028-01-01 00:00:00 +00:00
+    ics: RRULE:FREQ=WEEKLY;INTERVAL=2;BYDAY=WE
 
   - summary: NumPy Optimization Team meeting
     description: |
@@ -50,11 +42,7 @@ events:
     begin: 2025-01-20 17:00:00 +00:00
     end: 2025-01-20 18:00:00 +00:00
     url: https://numfocus-org.zoom.us/j/88162122074?pwd=a3h0cTZubzlLcTZzMVhCL1AxUVFMdz09
-    repeat:
-      interval:
-        # seconds, minutes, hours, days, weeks, months, years
-        days: 21
-      until: 2028-01-01 00:00:00 +00:00
+    ics: RRULE:FREQ=WEEKLY;INTERVAL=3;BYDAY=MO
 
   - summary: NumPy New Contributors' Hour
     description: |

@@ -16,7 +16,8 @@ and place it somewhere on your path.
 
 ## Building the website
 
-For development, start the development server using
+After cloning, run `make submodules` once to initialize the site content and theme.
+Then start the development server using
 
 ```
 make serve-dev
